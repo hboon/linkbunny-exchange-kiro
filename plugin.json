@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "linkbunny-exchange",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Use Kiro to run contextual nofollow link exchanges for sites you control.",
   "author": { "name": "LinkBunny", "url": "https://getlinkbunny.com" },
   "keywords": [
