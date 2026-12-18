@@ -1,6 +1,6 @@
 ---
 name: linkbunny-exchange
-description: Check LinkBunny account and site status, then help the site owner review and carry out contextual nofollow link exchanges.
+description: Build links through LinkBunny, a contextual nofollow backlink exchange. Check account and site status, then help the site owner review and carry out link exchanges. Use when the owner wants link building, a backlink exchange or nofollow backlinks for a site they control.
 ---
 
 # LinkBunny Exchange
